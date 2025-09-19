@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>
+		User is 
+		<span th:style="${isActive}?'color:red':'color:green'" th:text="${isActive}?'Active':'Not Active'"></span>
+	</h1>
+	<h1 th:if="${gender}=='M'">Male
+	</h1>
+	<h1 th:unless="${gender}=='M'">Female
+	</h1>
+	
+	<div th:switch="${#lists.size(mylist)}">
+		<h1 th:case="'0'">No Element</h1>
+		<h1 th:case="'1'">One Element</h1>
+		<h1 th:case="*">More than one element</h1>
+	</div>
+</body>
+</html>

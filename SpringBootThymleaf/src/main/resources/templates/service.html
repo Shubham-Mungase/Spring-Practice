@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>This is service of Shubham Mungase</h1>
+	<footer id="hosttag" th:replace="footer::footer1"></footer>
+	<footer id="hosttag" th:include="footer::footer1"></footer>
+	<footer id="hosttag" th:insert="footer::footer1"></footer>
+	
+	<footer id="hosttag" th:replace="footer::footer2('Shubham Mungase','is web devloper')"></footer>
+	<footer id="hosttag" th:replace="footer::footer2(${title},${subtitle})"></footer>
+</body>
+</html>

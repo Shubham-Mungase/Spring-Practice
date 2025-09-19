@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Success Form</title>
+</head>
+<body>
+    <h2>Success Form</h2>
+    <p th:text="${msg}"></p>
+	<a href="product">Add One More Product</a>
+	
+
+	<form method="get" th:action="@{/display}">
+		<input type="submit" value="Show the details">
+	</form>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Employee Dashboard</title>
+</head>
+<body>
+    <h2>Welcome, <span th:text="${loginEmployee.empName}"></span>!</h2>
+
+	<font style="color: greenyellow;" th:text="${msg}"></font>
+    <h3>Your Profile Details</h3>
+    <ul>
+        <li><strong>Email:</strong> <span th:text="${loginEmployee.empEmail}"></span></li>
+        <li><strong>Salary:</strong> ₹<span th:text="${loginEmployee.empSalary}"></span></li>
+        <li><strong>Age:</strong> <span th:text="${loginEmployee.empAge}"></span></li>
+        <li><strong>Date of Birth:</strong> <span th:text="${loginEmployee.empDob}"></span></li>
+    </ul>
+
+    <br/>
+    <a href="logout">Logout</a>
+	<a href="allemps">All Employees</a>
+</body>
+</html>

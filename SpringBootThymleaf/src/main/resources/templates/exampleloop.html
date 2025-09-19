@@ -1,0 +1,76 @@
+<!-- <!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>
+		Elements in loop
+	</h1>
+	<ul>
+		<li th:each="n,status :${names}"><span th:text="${status.index}+' '+${n}"></span></li>
+	</ul>
+	<ul>
+		<li th:each="n,status :${names}"><span th:style="${status.odd}?'font-weight:bold;color:blue':' '" th:text="${status.index}+' '+${n}"></span></li>
+	</ul>
+	<ul>
+		<li th:each="n,status :${names}"><span th:style="${status.first}?'font-weight:bold;color:blue':' '" th:text="${status.index}+' '+${n}"></span></li>
+	</ul>
+	<ul>
+		<li th:each="n,status :${names}"><span th:text="${status.count}+' '+${n}"></span></li>
+	</ul>
+	<ul>
+		<li th:each="n,status :${names}"><span th:text="${status.size}+' '+${n}"></span></li>
+	</ul>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Thymeleaf Loop Example</title>
+</head>
+<body>
+    <h1>Elements in loop</h1>
+
+    <!-- Basic index -->
+    <ul>
+        <li th:each="n, status : ${names}">
+            <span th:text="${status.index} + ' ' + ${n}"></span>
+        </li>
+    </ul>
+
+    <!-- Odd elements in bold and blue -->
+    <ul>
+        <li th:each="n, status : ${names}">
+            <span th:style="${status.odd} ? 'font-weight:bold;color:blue' : ''"
+                  th:text="${status.index} + ' ' + ${n}"></span>
+        </li>
+    </ul>
+
+    <!-- First element bold and blue -->
+    <ul>
+        <li th:each="n, status : ${names}">
+            <span th:style="${status.first} ? 'font-weight:bold;color:blue' : ''"
+                  th:text="${status.index} + ' ' + ${n}"></span>
+        </li>
+    </ul>
+
+    <!-- One-based count -->
+    <ul>
+        <li th:each="n, status : ${names}">
+            <span th:text="${status.count} + ' ' + ${n}"></span>
+        </li>
+    </ul>
+
+    <!-- Size of collection -->
+    <ul>
+        <li th:each="n, status : ${names}">
+            <span th:text="${status.size} + ' ' + ${n}"></span>
+        </li>
+    </ul>
+</body>
+</html>

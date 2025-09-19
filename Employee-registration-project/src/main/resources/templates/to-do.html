@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee List</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Employee Details</h2>
+    <table class="table table-bordered table-striped table-hover">
+		<p th:text="${msg}"></p>
+        <thead class="table-dark">
+            <tr>
+               <!-- <th>Emp ID</th>-->
+                <th>Name</th>
+                <th>Email</th>
+                <th>Salary</th>
+                <th>Age</th>
+                <th>DOB</th>
+               <!-- <th>Password</th>-->
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="emp : ${emps}">
+                <td th:text="${emp.empId}" hidden>101</td>
+                <td th:text="${emp.empName}">John Doe</td>
+                <td th:text="${emp.empEmail}">john@example.com</td>
+                <td th:text="${emp.empSalary}">50000.0</td>
+                <td th:text="${emp.empAge}">30</td>
+                <td th:text="${emp.empDob}">1995-01-01</td>
+                <td th:text="${emp.empPwd}" hidden>1234</td>
+                <td>
+                    <a th:href="@{'/edit/' + ${emp.empId}}" class="btn btn-sm btn-primary">Edit</a>
+                    <a th:href="@{'/delete/' + ${emp.empId}}" class="btn btn-sm btn-danger"
+                       onclick="return confirm('Are you sure you want to delete this employee?')">Delete</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Bootstrap JS (Optional) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

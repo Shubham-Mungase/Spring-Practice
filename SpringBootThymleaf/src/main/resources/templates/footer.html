@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<footer id="fragmenttag" th:fragment="footer1">
+	<div class="container">
+		<h1>Shubham Mungase</h1>
+		<h2>Contact no:-7499028133</h2>
+		<p>asdlkjskl;ajlkdjaslkjdljsal;kjdl;jsalkjd;lkjs;kjdlksjlkdjjsa</p>
+	</div>
+</footer>
+<footer id="fragmenttag1" th:fragment="footer2(title,subtitle)">
+	<div class="container">
+		<h1>Shubham Mungase</h1>
+		<h3 th:text="${title}"></h3>
+		<h3 th:text="${subtitle}"></h3>
+		<h2>Contact no:-7499028133</h2>
+		<p>asdlkjskl;ajlkdjaslkjdljsal;kjdl;jsalkjd;lkjs;kjdlksjlkdjjsa</p>
+	</div>
+</footer>
+
+</body>
+</html>

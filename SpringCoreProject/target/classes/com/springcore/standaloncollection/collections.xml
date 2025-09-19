@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xmlns:context="http://www.springframework.org/schema/context"
+ xmlns:p="http://www.springframework.org/schema/p"
+ xmlns:util="http://www.springframework.org/schema/util"
+ xsi:schemaLocation="http://www.springframework.org/schema/beans
+ http://www.springframework.org/schema/beans/spring-beans.xsd
+ http://www.springframework.org/schema/context
+ http://www.springframework.org/schema/context/spring-context.xsd
+  http://www.springframework.org/schema/util
+ http://www.springframework.org/schema/util/spring-util.xsd
+ ">
+    <!-- List Collection -->
+    <util:list list-class="java.util.LinkedList" id="myphones">
+        <value>12345</value>
+        <value>78909</value>
+        <value>87654</value>
+        <value>65478</value>
+    </util:list>
+
+    <!-- Map Collection -->
+    <util:map map-class="java.util.HashMap" id="mycourses">
+        <entry key="java" value="2 month"/>
+        <entry key="python" value="3 month"/>
+    </util:map>
+	<util:properties id="myprop">
+		<prop key="uname">Shree</prop>
+		<prop key="password">1234</prop>
+	</util:properties>
+	<util:set set-class="java.util.LinkedHashSet" id="myaddress">
+		<value>Nagar</value>
+		<value>Pune</value>
+		<value>Mumbai1</value>
+	</util:set>
+    <!-- Employee Bean -->
+    <bean class="com.springcore.standaloncollection.Emp" name="emp">
+    <property name="empId" value="1"/>
+    <property name="empName" value="Shubham"/>
+        <property name="phones" ref="myphones"/>
+        <property name="courses" ref="mycourses"/>
+        <property name="address" ref="myaddress"/>
+<property name="props" ref="myprop"/>
+
+    </bean>
+
+</beans>
